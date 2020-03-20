@@ -17,5 +17,4 @@ Eftersom jag inte var med på genomgången om hur en GUI funkade så var början
 
 
 Sammanfattning
-
 Arbetet har inte gått speciellt bra eftersom det var länge sedan jag kodade innan detta projekt samt att jag inte hade varit närvarande under genomgång. Jag har lärt mig mer om GUI editor och förstår nu lite mer om hur man gör projektet. Min notepad har inga funktioner som fungerar just nu men det kommer att läggas till. 
